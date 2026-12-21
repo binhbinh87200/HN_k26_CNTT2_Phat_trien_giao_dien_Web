@@ -1,0 +1,107 @@
+<!--! header : 2 phần h1 , nav -->
+
+<!-- main : 3 phần section -->
+
+<!-- footer -->
+
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xưởng Gốm Mộc</title>
+</head>
+
+<body>
+    
+  <header>
+    <h1>Xưởng Gốm Mộc</h1>
+      <nav>
+        <a href="#gioi-thieu">Giới thiệu</a> |
+        <a href="#lich">Lịch học</a> |
+        <a href="#dang-ky">Đăng ký</a>
+      </nav>
+  </header>
+
+   
+    <main>
+      <section id="gioi-thieu">
+        <h2>Chạm tay vào đất</h2>
+        <img src="gom.svg" alt="Hình ảnh bình gốm" width="560" height="130">
+        <p>Tự tay làm một món quà từ đất sét. <strong>Chỉ nhận 12 người mỗi ca.</strong></p>
+          <ul>
+            <li>Xưởng chuẩn bị đất sét và dụng cụ.</li>
+            <li>Mang theo tạp dề cá nhân.</li>
+          </ul>
+      </section>
+
+      <section id="lich">
+        <h2>Lịch học cuối tuần</h2>
+
+          <table border="1">
+            <thead>
+              <tr>
+                <th>Ngày</th>
+                <th>Khung giờ</th>
+                <th>Hoạt động</th>
+                <th>Phí/người</th>
+              </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th rowspan="2">Thứ Bảy</th>
+                        <td>08:00 - 10:00</td>
+                        <td>Nặn cốc</td>
+                        <td>120.000đ</td>
+                    </tr>
+                    <tr>
+                        <td>14:00 - 16:00</td>
+                        <td>Vẽ đĩa</td>
+                        <td>150.000đ</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="4"><em>Phí đã bao gồm chi phí nung gốm.</em></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section id="dang-ky">
+            <h2>Đăng ký tham gia</h2>
+
+            <form action="/dang-ky" method="post">
+                <div>
+                  <label for="ho-ten">Họ tên</label>
+                  <input type="text" id="ho-ten" name="ho_ten" minlength="2" maxlength="50" required>
+                </div>
+                <br>
+
+                <div>
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" required>
+                </div>
+                <br>
+
+                <div>
+                    <label for="dien-thoai">Điện thoại</label>
+                    <input type="tel" id="dien-thoai" name="sdt" pattern="0[0-9]{9}" placeholder="0xxxxxxxxx" required>
+                </div>
+                <br>
+
+                <div>
+                    <label for="so-nguoi">Số người</label>
+                    <input type="number" id="so-nguoi" name="so_nguoi" min="1" max="4" value="1" required>
+                </div>
+                <br>
+
+                <div>
+                    Ca học:
+                    <input type="radio" id="ca-sang" name="ca" value="sang" required>
+                    <label for="ca-sang">Sáng</label>
+                    <input type="radio" id="ca-chieu" name="ca" value="chieu">
+                    <label for="ca-chieu">Chiều</label>
+                </div>
+                <br>
