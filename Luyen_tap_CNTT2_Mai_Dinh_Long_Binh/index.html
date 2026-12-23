@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chụp ảnh phố | Xưởng Nâu</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+
+  <body>
+    <header>
+      <p>Xưởng Nâu</p> 
+      <nav><a href="#dang-ky">Đăng ký</a></nav>  
+    </header>
+
+    <p>
+      <h1>Chụp ảnh phố</h1>
+      <img src="images/cam.svg" alt="Ảnh xưởng nâu" width="300">
+
+      <article>
+        <p>Ánh sáng và góc máy.</p> <p class=dat-cho>Chỉ còn 8 chỗ.</p>
+      </article>
+      
+
+      <ul>
+        <li>Chụp ngược sáng</li>
+        <li>Bố cục đường phố</li>
+      </ul>
+
+      <h2>Lịch học</h2>
+      <table border="1" >
+        <tr>
+          <th>Ca</th>  
+          <th>Giờ</th>
+        </tr>
+
+        <tr>
+          <td>Sáng</td>
+          <td>08:00</td>  
+        </tr>
+
+        <tr>
+          <td>Chiều</td>  
+          <td>14:00</td>
+        </tr>
+      </table>
+
+      <form action="/dang-ky." method="post">
+         <h2>Đăng ký</h2>
+
+         <div>
+          <label for="ho-ten">Họ tên</label>
+          <input type="text"
+                 id="ho-ten"
+                 name="ho_ten"
+                 minlength="1" maxlength="50"
+                 required
+          />       
+           
+         </div>
+         <br>
+
+         <div>
+           <label for="tai-khoan-email">Email</label> 
+           <input type="email"
+                  id="tai-khoan-email"
+                  name="tai_khoan_email"
+                  required
+           />       
+         </div>
+         <br>
+
+         <div>
+            <label for="ca-hoc">Ca học</label>
+            <select id="ca-hoc" name="ca_hoc">
+              <option value="sang">Sáng</option>
+              <option value="chieu">Chiều</option>
+            </select>
+         </div>
+         <br>
+
+        <button type="submit">Giữ chỗ</button>
+      </form>
+    </main>
+
+    <footer>
+      <p>Liên hệ Xưởng Nâu tại sảnh B.</p>
+    </footer>
+
+  </body>
+</html>
