@@ -6,7 +6,7 @@ Mã đề A
 Câu 1 :Vì sao trang có chữ nhưng mất màu? Viết lại dòng trên. Nếu chỉ sửa màu trong Elements rồi tải lại, màu
 có còn không? Muốn lưu lâu dài, em sửa ở đâu?
  Khi trang có chữ nhưng mất màu, do chưa gắn đường dẫn tới file css nên tệp html không thể lấy màu từ css.
- Cách fix: thêm dòng <link rel="stylesheet" href="style.css"> vào phần head của html
+ Cách fix: thêm dòng <link rel="stylesheet" href="css/style.css"> vào phần head của html
  Nếu chỉ sửa màu trong elements khi tải lại màu sẽ mất, vì đó chỉ sửa ở clients chứ không phải sever
  MUốn lưu lâu dài cần sửa trong file css bằng external
 
