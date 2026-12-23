@@ -16,8 +16,8 @@ thích vì sao ô đánh dấu không có trong dữ liệu.
 
 Sau khi sửa:
 <form action="/tim" method="get">
-<label for="q">Từ khóa</label>
-<input id="q" name="q" value="anh pho">
+<label for="tu">Từ khóa</label>
+<input id="tu" name="q" value="anh pho">
 <input type="radio" name="buoi" value="sang" checked>
 <input type="checkbox" name="tang" value="1">
 <button>Tìm</button>
