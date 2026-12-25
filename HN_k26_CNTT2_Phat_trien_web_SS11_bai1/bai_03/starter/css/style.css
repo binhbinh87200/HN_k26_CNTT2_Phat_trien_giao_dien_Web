@@ -1,0 +1,85 @@
+/* Ô Mưa Phùn - kiểu của trang chủ */
+
+/* Bộ nhận diện */
+* {
+  box-sizing: border-box;
+}
+
+/* Nền tảng trang: phông chữ, cỡ chữ, màu chữ và màu nền */
+body {
+  margin: 0;
+  font-family: Mulish, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #1c2a36;
+  background-color: #f4f7fa;
+}
+
+/* Tiêu đề: phông chữ và màu dùng chung cho h1, h2, h3 */
+h1,
+h2,
+h3 {
+  font-family: Quicksand, Arial, sans-serif;
+  color: #1f5f8b;
+}
+
+/* Đầu trang: xếp các khối theo hàng ngang, tự xuống dòng khi hẹp */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 24px;
+  border-bottom: 1px solid #d3dde6;
+  background-color: #ffffff;
+}
+
+/* Logo: tên cửa hàng */
+.logo {
+  font-family: Quicksand, Arial, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: #1f5f8b;
+}
+
+/* Menu chính: danh sách liên kết nằm ngang, không có dấu đầu dòng */
+.main-nav ul {
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.main-nav a {
+  font-weight: 700;
+  text-decoration: none;
+  color: #1f5f8b;
+}
+
+/* Công cụ mua sắm: khối chứa ô tìm kiếm và giỏ hàng */
+.shop-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Ô tìm kiếm: căn các thành phần trên cùng một hàng */
+.search-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Liên kết giỏ hàng: nút bo tròn nền vàng */
+.cart-link {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #1c2a36;
+  background-color: #ffd23f;
+}
